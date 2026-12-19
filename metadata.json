@@ -1,0 +1,6 @@
+{
+  "name": "Rapid Cockpit",
+  "description": "Kırmızı 2017 Skoda Rapid Spaceback için 16:9 Android araç ekranı arayüzü: doğrudan Android Auto erişimi, GPS hız göstergesi, yol bilgisayarı ve medya kontrolü.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
